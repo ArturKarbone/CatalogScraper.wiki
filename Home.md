@@ -7,5 +7,5 @@ Simple TimeTracker
 |   |   |   |   |  
 | 02.24.2017  | Dmitry | Dirty scraping for single entry | 4 hours |
 |   |   |   |   |
-| 02.27.2017. | Dmitry | Cleaner scarping into an object, simple data model | 3 hours |
+| 02.27.2017. | Dmitry | Cleaner scraping into an object, simple data model | 3 hours |
 |   |   |   |   |      |
