@@ -12,3 +12,5 @@ Simple TimeTracker
 | 02.28.2017. | Dmitry | Deciding between phantomjs-jsdom-zombie for navigation pusrposes | 2 hours |
 |   |   |   |   |      |
 | 03.01.2017. | Dmitry | figuring out that phantomjs is the right tool | 3 hours |
+|   |   |   |   |      |
+| 03.03.2017. | Dmitry | fighting with encoding issues, connecting phatnomjs via casperjs | 5 hours |
