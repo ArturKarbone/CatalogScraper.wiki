@@ -14,3 +14,4 @@ Simple TimeTracker
 | 03.01.2017. | Dmitry | figuring out that phantomjs is the right tool | 3 hours |
 |   |   |   |   |      |
 | 03.03.2017. | Dmitry | fighting with encoding issues, connecting phatnomjs via casperjs | 5 hours |
+| 03.06.2017  | Artur  | PM | 25m|
