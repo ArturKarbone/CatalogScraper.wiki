@@ -17,3 +17,4 @@ Simple TimeTracker
 | 03.06.2017  | Artur  | PM | 25m|
 | 03.06.2017  | Dmitry  | Finding a lot of ways that don't work, and JSON to CSV convertion in playground | 4 hours|
 | 03.07.2017  | Dmitry  | Figuring out non ASCII conversion to CSV, converting parsing results to CSV file | 3 hours|
+| 03.08.2017  | Dmitry  | Making navigation between pages via Casper.js | 4 hours|
