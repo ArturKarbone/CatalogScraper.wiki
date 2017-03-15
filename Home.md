@@ -20,5 +20,5 @@ Simple TimeTracker
 | 03.08.2017  | Dmitry  | Making navigation between pages via Casper.js | 4 hours|
 | 03.09.2017  | Artur  | Refactoring/PM | 50m|
 | 03.10.2017  | Dmitry  | Taking super package OSMOSIS.js, navigating, parsisng and exporting | 5 hours|
-| 03.13.2017  | Dmitry  | Getting email as OuterHTML attribute, exporting to CSV| 3 hours|
+| 03.13.2017  | Dmitry  | Getting email as OuterHTML attribute, exporting to CSV(turned out not working 15.03)| 3 hours|
 | 03.14.2017  | Dmitry  | Not all emails are parsed, trying to pass javascript e-mail generation procedure| 4 hours|
