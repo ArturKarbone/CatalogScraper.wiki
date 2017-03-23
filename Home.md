@@ -23,3 +23,5 @@ Simple TimeTracker
 | 03.13.2017  | Dmitry  | Getting email as OuterHTML attribute, exporting to CSV(turned out not working 15.03)| 3 hours|
 | 03.14.2017  | Dmitry  | Not all emails are parsed, trying to pass javascript e-mail generation procedure| 4 hours|
 | 03.15.2017  | Dmitry  | Parsing e-mail generating script| 3 hours|
+| 03.22.2017  | Dmitry  | Putting every-ing together| 2 hours|
+| 03.23.2017  | Dmitry  | Scraping itself, validating, formating excel files| 4 hours|
